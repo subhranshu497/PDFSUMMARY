@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+PyMuPDF
+pdfminer.six
+google-generativeai
+lancedb
+anthropic
+streamlit
+pytest
