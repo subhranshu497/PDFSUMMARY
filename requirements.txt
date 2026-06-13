@@ -4,7 +4,7 @@ python-multipart
 python-dotenv
 PyMuPDF
 pdfminer.six
-google-generativeai
+voyageai
 lancedb
 anthropic
 streamlit

@@ -3,6 +3,9 @@ import tempfile
 import os
 from pathlib import Path
 
+from ingest import ingest_pdf
+from rag import query_rag
+
 # ---------------------------------------------------------------------------
 # Page config
 # ---------------------------------------------------------------------------
@@ -11,21 +14,6 @@ st.set_page_config(
     page_icon="📄",
     layout="wide",
 )
-
-# ---------------------------------------------------------------------------
-# Backend stubs — replace with real implementations in backend modules
-# ---------------------------------------------------------------------------
-
-def ingest_pdf(file_path: str) -> dict:
-    """Extract text, chunk, embed and store in LanceDB. Returns stats."""
-    # TODO: wire to backend/ingestion.py
-    raise NotImplementedError("Ingestion backend not implemented yet.")
-
-
-def query_rag(question: str) -> dict:
-    """Retrieve relevant chunks and answer via Claude Haiku. Returns answer + sources."""
-    # TODO: wire to backend/rag.py
-    raise NotImplementedError("RAG backend not implemented yet.")
 
 
 # ---------------------------------------------------------------------------
